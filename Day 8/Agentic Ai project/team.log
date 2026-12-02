@@ -1,0 +1,17 @@
+2026-12-02 11:50:37,984 supervisor -> sales
+2026-12-02 11:50:39,946 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:50:40,586 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:50:41,112 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:50:41,115 sales: appointment details collected
+2026-12-02 11:50:41,117 supervisor -> operations
+2026-12-02 11:50:46,337 owner_approval: approved=True
+2026-12-02 11:50:46,343 operations: appointment saved
+2026-12-02 11:50:46,346 supervisor -> FINISH
+2026-12-02 11:51:45,443 supervisor -> sales
+2026-12-02 11:51:46,685 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:51:47,255 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 11:51:47,258 sales: appointment details collected
+2026-12-02 11:51:47,259 supervisor -> operations
+2026-12-02 11:51:50,502 owner_approval: approved=False
+2026-12-02 11:51:50,504 decline: appointment not approved
+2026-12-02 11:51:50,506 supervisor -> FINISH
