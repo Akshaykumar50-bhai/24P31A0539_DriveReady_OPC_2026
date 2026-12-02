@@ -9,3 +9,6 @@
 <h2>Pydantic model for my business </h2>
 <p>In my business the pydantic model consists of the name , booking date and timings. for the bot side. It is responsible to collect the required information from customers to book appointments.</p>
 <p>In the backend , The collected details are sent to the book_appointment functions where it books the appointment on the give details of customer. </p>
+
+<H2>Agentic Ai project</H2>
+<p>I have uploaded my clinic receptionist project folder into the repositery.</p>
