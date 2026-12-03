@@ -1,0 +1,2 @@
+booking_id,name,date,time,doctor,speciality,fee,status
+SSC0001,Akshay,2026-12-04,09:00,Dr. Ramesh,General Physician,300,CONFIRMED
