@@ -1,4 +1,4 @@
-# Sri Sai Clinic – Multi-Agent AI System
+# Clinic – Multi-Agent AI System
 
 ## 1. Role Cards
 
